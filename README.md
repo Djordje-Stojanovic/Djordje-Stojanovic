@@ -1,6 +1,6 @@
 ### Djordje Stojanovic
 
-GPU inference, low-level systems, and reproducible hardware benchmarks.
+GPU inference, LLM Skills/Prompts/Templates, low-level systems, GB10 Blakwell Tuning and reproducible hardware benchmarks.
 
 #### Featured Work
 - **[dgx-spark-inferencetune](https://github.com/Djordje-Stojanovic/dgx-spark-inferencetune)** - Public 3-patch vLLM recipe for `Qwen4-35B-A3B` on a single NVIDIA DGX Spark (GB10): **100.2 tok/s** c1 (+62%), **284.2 tok/s** c10, **85.0 tok/s** at 100K context, **2.65M FP8 KV cache** at **0.0247 KLD** vs BF16, zero custom CUDA.
